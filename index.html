@@ -4,100 +4,82 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Marek Maxa builds analytical and software projects across academic and practical settings.">
-    <meta name="keywords" content="Marek Maxa, financial mathematics, software, projects, analytics">
     <meta property="og:title" content="Marek Maxa">
     <meta property="og:description" content="Personal site for academic and practical projects in mathematics, analytics, and software.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://marek-maxa.github.io/">
     <meta property="og:image" content="https://marek-maxa.github.io/assets/og-image.jpg">
     <title>Marek Maxa</title>
-    <script src="scripts/darkmode.js"></script>
+    <script src="scripts/site.js"></script>
     <link rel="stylesheet" href="assets/styles.css">
-    <script defer src="scripts/projects-data.js"></script>
-    <script defer src="scripts/projects.js"></script>
     <link rel="icon" href="assets/venus.ico" type="image/x-icon">
 </head>
 <body>
     <a href="#main-content" class="skip-link">Skip to content</a>
-    <div id="navbar">
-        <nav class="navbar" aria-label="Main navigation">
-            <div class="navbar-container">
-                <a class="navbar-title" href="/">Marek Maxa</a>
-                <ul class="navbar-links">
-                    <li><a href="/pages/projects.html">Projects</a></li>
-                </ul>
-                <button id="theme-toggle" type="button">Theme</button>
-            </div>
-        </nav>
-    </div>
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="navbar-container">
+            <a class="navbar-title" href="/">Marek Maxa</a>
+            <ul class="navbar-links">
+                <li><a href="/pages/projects.html">Projects</a></li>
+            </ul>
+            <button id="theme-toggle" type="button">Theme</button>
+        </div>
+    </nav>
 
     <main id="main-content">
-        <div class="page-shell content-shell stack">
-            <section class="intro">
-                <div>
-                    <p class="eyebrow">About</p>
-                    <h1>Marek Maxa</h1>
-                </div>
-                <div class="intro-copy lead">
-                    <p>I'm currently pursuing a Master's degree in Financial Mathematics at the Faculty of Mathematics and Physics, Charles University. Last semester, I had the opportunity to study at the Technical University of Munich as part of the Erasmus programme. Alongside my studies, I work part-time at Roklen, where I'm involved in an algorithmic trading project.</p>
-                    <p>Outside of work and university, you'll usually find me playing the guitar, hiking, swimming, or occasionally hitchhiking.</p>
-                </div>
-            </section>
+        <h1 class="title">Marek Maxa</h1>
 
-            <section class="contact-block" id="contact">
-                <p class="eyebrow">Contact</p>
-                <ul class="link-list">
-                    <li>
-                        <strong>Email</strong>
-                        <a href="mailto:maxamarek1@gmail.com">maxamarek1@gmail.com</a>
-                    </li>
-                    <li>
-                        <strong>LinkedIn</strong>
-                        <a href="https://www.linkedin.com/in/mmaxa/" target="_blank" rel="noopener noreferrer">mmaxa</a>
-                    </li>
-                    <li>
-                        <strong>GitHub</strong>
-                        <a href="https://github.com/marek-maxa" target="_blank" rel="noopener noreferrer">marek-maxa</a>
-                    </li>
-                    <li>
-                        <strong>x.com</strong>
-                        <a href="https://x.com/MaxaMarek_" target="_blank" rel="noopener noreferrer">@MaxaMarek_</a>
-                    </li>
-                    <li>
-                        <strong>Signal</strong>
-                        <a>@markov.42</a>
-                    </li>
-                </ul>
-            </section>
+        <section class="abstract" id="about">
+            <h2>About</h2>
+            <p>I’m currently pursuing a Master’s degree in Financial Mathematics at the Faculty of Mathematics and Physics, Charles University. Last semester, I had the opportunity to study at the Technical University of Munich as part of the Erasmus programme. Alongside my studies, I work part-time at Roklen, where I’m involved in an algorithmic trading project.</p>
+            <p>Outside of work and university, you’ll usually find me playing the guitar, hiking, swimming, or occasionally hitchhiking.</p>
+        </section>
 
-            <section class="friends-block" id="friends">
-                <p class="eyebrow">Friends</p>
-                <ul class="link-list">
-                    <li>
-                        <strong>Vojtech Votruba</strong>
-                        <a href="https://vojtech-votruba.github.io/" target="_blank" rel="noopener noreferrer">vojtech-votruba.github.io</a>
-                    </li>
-                    <li>
-                        <strong>Lukas Vesrkna</strong>
-                        <a href="https://lesves.github.io/" target="_blank" rel="noopener noreferrer">lesves.github.io</a>
-                    </li>
-                </ul>
-            </section>
-        </div>
+        <section id="contact">
+            <h2>Contact</h2>
+            <table class="booktabs">
+                <tr>
+                    <th scope="row">Email</th>
+                    <td><a href="mailto:maxamarek1@gmail.com">maxamarek1@gmail.com</a></td>
+                </tr>
+                <tr>
+                    <th scope="row">LinkedIn</th>
+                    <td><a href="https://www.linkedin.com/in/mmaxa/" target="_blank" rel="noopener noreferrer">mmaxa</a></td>
+                </tr>
+                <tr>
+                    <th scope="row">GitHub</th>
+                    <td><a href="https://github.com/marek-maxa" target="_blank" rel="noopener noreferrer">marek-maxa</a></td>
+                </tr>
+                <tr>
+                    <th scope="row">x.com</th>
+                    <td><a href="https://x.com/MaxaMarek_" target="_blank" rel="noopener noreferrer">@MaxaMarek_</a></td>
+                </tr>
+                <tr>
+                    <th scope="row">Signal</th>
+                    <td>@markov.42</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="friends">
+            <h2>Friends</h2>
+            <ol class="refs">
+                <li><span>Vojtech Votruba. <a href="https://vojtech-votruba.github.io/" target="_blank" rel="noopener noreferrer">vojtech-votruba.github.io</a></span></li>
+                <li><span>Lukas Veskrna. <a href="https://lesves.github.io/" target="_blank" rel="noopener noreferrer">lesves.github.io</a></span></li>
+            </ol>
+        </section>
     </main>
 
-    <div id="footer">
-        <footer>
-            <div class="footer-content">
-                <p>&copy; <span id="copyright-year">2026</span> Marek Maxa</p>
-                <ul class="social-links">
-                    <li><a href="mailto:maxamarek1@gmail.com">Email</a></li>
-                    <li><a href="https://github.com/marek-maxa" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                    <li><a href="https://www.linkedin.com/in/marek-maxa-56b01a36a/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                </ul>
-            </div>
-        </footer>
-    </div>
-    <script src="scripts/components.js"></script>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; <span id="copyright-year">2026</span> Marek Maxa</p>
+            <ul class="social-links">
+                <li><a href="mailto:maxamarek1@gmail.com">Email</a></li>
+                <li><a href="https://github.com/marek-maxa" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/mmaxa/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            </ul>
+        </div>
+    </footer>
+    <p class="folio" aria-hidden="true">1</p>
 </body>
 </html>

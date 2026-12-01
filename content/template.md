@@ -1,20 +1,12 @@
----
-title: Project title
-updated: 2026-08
-summary: A short project description shown on the Projects overview page.
-link_label: Project repository
-link_url: https://github.com/username/project
----
-
 ## Introduction
 
-Write the project text in sections introduced by a level-two heading. Every `##` heading creates a separate section on the project page. Ordinary consecutive lines form one paragraph.
+Write the project text in sections introduced by a level-two heading. Every `##` heading starts a numbered section on the project page. Ordinary consecutive lines form one paragraph.
 
 Text can contain **bold text**, *italic text*, and `inline code`. These styles can also be used in headings, lists, and callouts where appropriate.
 
 ### Lower-level headings
 
-Headings from `###` through `######` are supported inside a section.
+Headings from `###` through `######` are supported inside a section; `###` headings are numbered as subsections.
 
 ## Links and repository files
 
@@ -22,7 +14,7 @@ Use [an external hyperlink](https://example.com) for a web page.
 
 Use [a link to a PDF stored in the repository](/assets/document.pdf) for a file uploaded under `assets`. Replace `document.pdf` with the real filename; an absolute path beginning with `/assets/` keeps the link valid from every project page. Links open in a new tab.
 
-The `link_label` and `link_url` fields in the front matter create an optional prominent link next to the update date. Remove both lines when the project has no header link.
+The title, date, summary and the optional link next to the date are not written in this file; they come from the project's entry in `scripts/projects-data.js`.
 
 ## Lists
 
@@ -53,7 +45,7 @@ Lists are currently single-level; do not indent items to create nested lists.
 > [!IDEA]
 > A possible extension or future direction.
 
-Supported callout types are `NOTE`, `TIP`, `WARNING`, `RESULT`, and `IDEA`. Text after the type replaces the default callout title. Prefix every line belonging to a callout with `>`.
+Supported callout types are `NOTE`, `TIP`, `WARNING`, `RESULT`, and `IDEA`. Text after the type replaces the default callout title. Prefix every line belonging to a callout with `>`; the callout ends at the first line without it.
 
 ## Images
 
@@ -90,9 +82,7 @@ Keep the opening and closing `$$` on their own lines. Project detail pages load 
 
 ## Authoring checklist
 
-1. Copy this file to `content/projects/project-slug.md`.
-2. Replace all front-matter values and example content.
-3. Add the same slug and Markdown path to `scripts/projects-data.js`.
-4. Copy a project HTML wrapper under `pages/projects/project-slug.html` and set its `data-project-slug` to the same slug.
-5. Put linked documents and images in `assets`, then verify their exact filenames and capitalization.
-6. Open both the Projects overview and the project detail page through a local web server; direct `file://` viewing cannot fetch the Markdown file.
+1. Copy this file to `content/projects/project-slug.md` and replace the example content.
+2. Add an entry with the same slug, the title, date and summary to `scripts/projects-data.js`. The note is then served at `/pages/project.html?p=project-slug`.
+3. Put linked documents and images in `assets`, then verify their exact filenames and capitalization.
+4. Open both the Projects overview and the project detail page through a local web server; direct `file://` viewing cannot fetch the Markdown file.
