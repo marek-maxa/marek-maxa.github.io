@@ -163,7 +163,7 @@
         if (!project) {
             container.innerHTML = `
                 <h1 class="title">Project not found</h1>
-                <p class="lead">The requested project does not exist in <code>scripts/projects-data.js</code>.</p>
+                <p class="lead">The requested project does not exist.</p>
                 <p><a href="/pages/projects.html">Back to projects</a></p>
             `;
             return;
